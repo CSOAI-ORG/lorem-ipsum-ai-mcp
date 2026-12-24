@@ -5,7 +5,7 @@ import urllib.error as _meter_urlerr
 Generate placeholder text in various styles and structures. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, random
 from datetime import datetime, timezone
